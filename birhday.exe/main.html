@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday.exe - Welcome</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="website">
+
+        <!-- HEADER -->
+        <header class="site-header">
+            <h1>BIRTHDAY.EXE</h1>
+        </header>
+
+        <!-- MAIN LAYOUT -->
+        <div class="layout">
+            <!-- SIDEBAR -->
+            <nav class="sidebar">
+                <h3>MAIN MENU</h3>
+                <button class="nav-button active" data-page="home">HOME</button>
+
+                <button class="nav-button" data-page="mosts">THE MOSTS</button>
+
+                <button class="nav-button" data-page="questions">TRY TO GUESS...</button>
+
+                <button class="nav-button" data-page="likes">'WHAT I LIKE' GAME</button>
+
+                <button class="nav-button" data-page="aviato">DON'T OPEN IT...</button>
+
+                <button class=nav-button data-page="gallery">GALLERY</button>
+
+                <button class="nav-button" data-page="final words">FINAL WORDS</button>
+            </nav>
+            <!-- CONTENT -->
+            <main class="main-content">
+                <!-- HOME -->
+                <section class="page-section active" data-page-section="home">
+                    <h2>WELCOME, BOO!</h2>
+                    <p>you've successfully entered the program</p>
+                    <div class="home-grid">
+                        <div class="content-box">
+                            <h3>YOUR DAILY BROWNIE</h3>
+                            <img src="images/brownie.jpg" alt="A brownie" class="brownie-image">
+                            <p>said by me personally, here you are</p>
+                        </div>
+                        <div class="content-box">
+                            <h3>SYSTEM STATUS</h3>
+                            <p>Nav: still extremely sweet.</p>
+                            <p>Compatibility: 100%</p>
+                            <p>Anna's affection: detected.</p>
+                        </div>
+                    </div>
+                </section>
+                <!-- THE MOSTS -->
+                <section class="page-section" data-page-section="mosts">
+                    <div class="mosts-desktop">
+                        <!--DESKTOP FOLDERS-->
+                        <div class="desktop-icons">
+                            <button class="desktop-folder" data-folder="funniests">
+                                <img src="images/folder.png" alt="Folder">
+                                <span>funniests</span>
+                            </button>
+
+                            <button class="desktop-folder" data-folder="most heartwarmings">
+                                <img src="images/folder.png" alt="Folder">
+                                <span>most heartwarmigs</span>
+                            </button>
+
+                            <button class="desktop-folder" data-folder="hottiests">
+                                <img src="images/folder.png" alt="Folder">
+                                <span>hottiests</span>
+                            </button>
+
+                            <button class="desktop-folder" data-folder="cutests">
+                                <img src="images/folder.png" alt="Folder">
+                                <span>cutiests</span>
+                            </button>
+
+                        </div>
+
+                        <!--FOLDER WINDOW-->
+                        <div class="folder-window" id="folderWindow" hidden>
+                            <div class="folder-title">
+                                <span id="folderTitle">Folder</span>
+                                <button id="closeFolder">X</button>
+                            </div>
+                            <div class="folder-content">
+                                <div class="folder-files" id="folderFiles">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- FILE WINDOW -->
+                    <div class="file-window" id="fileWindow" hidden>
+                        <div class="file-title">
+                            <span id="fileTitle">message.txt</span>
+                            <button id="closeFile">X</button>
+                        </div>
+                        <div class="file-content">
+                            <p id="fileMessage"></p>
+                        </div>
+                    </div>
+                </section>
+        <!-- QUESTIONS -->
+        <section class="page-section" data-page-section="questions">
+            <h2>DO YOU WANT TO KNOW...?</h2>
+            <p>Don't you dare just open these without trying to guess first</p>
+            <h2>TRY TO GUESS...</h2>
+            <div class="question-cards">
+                <button class="question-card" id="card1">
+                    75918896878278 (key: decimal code)
+                </button>
+                <button class="question-card" id="card2">
+                    62585E144A5B4E (key: hexademical code)
+                </button>
+                <button class="question-card" id="card3">
+                    164 150 145 40 142 145 163 164 41 (key: octal code)
+                </button>
+            </div>
+        </section>
+        <!-- WHAT I LIKE -->
+        <section class="page-section" data-page-section="likes">
+            <div class="love-game">
+                <!-- START MENU -->
+                <div class="game-menu" id="gameMenu">
+                    <h2>WHAT I LIKE MOST ABOUT YOU</h2>
+                    <p>catch the hearts to learn some new things i like about u</p>
+                    <button id="startGame">START GAME</button>
+                </div>
+                <!-- GAME SCREEN -->
+                <div class="game-screen" id="gameScreen">
+                    <div class="game-info">
+                        <span id="roundNumber">ROUND 1</span>
+                        <span id="heartCounter">0 / 15</span>
+                    </div>
+                    <div class="game-field" id="gameField">
+                        <!-- Hearts will appear here -->
+                    </div>
+                </div>
+                <!-- RESULT SCREEN -->
+                <div class="game-result" id="gameResult">
+                    <h2 id="resultTitle"></h2>
+                    <p id="resultMessage"></p>
+                    <button id="nextRound">NEXT ROUND</button>
+                    <button id="retryRound">TRY AGAIN</button>
+                </div>
+                <!-- FINAL SCREEN -->
+                <div class="game-final" id="gameFinal">
+                    <h2>YOU GOT THEM ALL!</h2>
+                    <p>someone really knows how to catch hearts ;)</p>
+                </div>
+
+            </div>
+        </section>
+        <!-- AVIATO -->
+        <section class="page-section" data-page-section="aviato">
+            <!-- ANIMATION -->
+            <div class="aviato-intro">
+                <h1>AVIATOOOOOOOOO!!!!!!!</h1>
+            </div>
+            <!-- MAIN CONTENT -->
+            <div class="pinguin-image">
+                <img src="images/pinguin.jpg" alt="pinguin">
+            </div>
+            <div class="aviato-content">
+                <h2>2EPQC;AVANXLAL[SPDQ,NFopidoviVOIGESNVWPWKCKDsjajaock</h2>
+                <p>some things are better left unexplained...</p>
+            </div>
+            <div class="aviato-content-2">
+                <p>yes, this is a penguin</p>
+            </div>
+        </section>
+        <section class="page-section" data-page-section="gallery">
+            <div class="page-gallery">
+                <div class="photo-player">
+                    <!-- Верхняя панель -->
+                     <div class="player-title">
+                        <span>PHOTO VIEWER :3</span>
+                        <span>_ □ X</span>
+                    </div>
+                    <!-- Панель управления -->
+                     <div class="player-toolbar">
+                        <button id="prev-photo">◀</button>
+                        <button id="next-photo">▶</button>
+                        <span class="player-address">PIXEL NAV AND ANNA ARE HAVING FUN</span>
+                    </div>
+            <!-- Область фотографии -->
+             <div class="photo-screen">
+                <img id="gallery-photo" src="images/im1.png" alt="Pixel art photo">
+            </div>
+            <!-- Нижняя панель -->
+            <div class="player-footer">
+                <span id="photo-counter">1 / 9</span>
+                <span>♥ ♥ ♥</span>
+            </div>
+            </div>
+        </div>
+        </section>
+        <section class="page-section" data-page-section="final words">
+            <div class="intro-page">
+                <h1>YOU NEED TO ANSWER THE QUESTION TO GET ACCESS TO THE FINAL LETTER ANNA HAS WROTE FOR YOU</h1>
+                <button id="start-final-button">START</button>
+            </div>
+            <div class="main-page-final">
+                <p>Characters A and B must meet.</p>
+                <p>Character A is the name of the episode from Silicon Valley, Season 2, Episode 4.</p>
+                <p>According to one theory, they are going to meet in a place whose name follows these clues:</p>
+                <ul>
+                <li>The last letter of the place’s name is the first letter of one of the characters’ names.</li> 
+                <li>The fourth letter of the place’s name is the third letter of both characters’ names.</li>
+                <li>The first syllable of the place’s name, in the language spoken there, has four meanings: “to eat,” “stupid,” “to hold,” and a traditional unit of length.</li>
+                </ul>
+                <p>Character A’s intention for the first few minutes of the meeting is described by the seventh line performed by Drake in the fourth single from Justin Bieber’s album Believe.</p>
+                <p>Character B’s intention is unknown. However, Character B thinks that Character A is hvcb zhu.
+                    <details class="cipher-hint">
+                        <summary>do u want a hint?</summary>
+                        <div class="hint-text">
+                            take the letter's position in the alphabet (counting from the beginning) and replace it with its position counting from the end. example: A = Z
+                        </div>
+                    </details>
+                </p>
+                <p>Characters A and B first met in a place whose name has the same number of letters as the names of the places where both characters live. It also begins with the same letter as the name of Character A’s place of residence.</p>
+                <h2 style="color: palevioletred">What is the name of the city where Character B lives?</h2>
+                <input id="city-guess" type="text">
+            </div>
+            <div class="site-modal" id="site-modal">
+                <div class="modal-window">
+                    <div class="modal-title">
+                        <span> BIRTHDAY.EXE </span>
+                        <button id="modal-close">X</button>
+                    </div>
+                    <div class="modal-content">
+                        <p id="modal-message">No. Try again.</p>
+                        <button id="modal-ok">OK</button>
+                    </div>
+                </div>
+            </div>
+            <div class="final-letter">
+                <img src="images/letter.jpg" alt="letter">
+                <div class="pixel-character2">
+                <img id="pixel-nav" src="images/im-he.png" alt="Pixel Nav">
+                <img id="pixel-nav-and-me" src="images/im-kiss.png" alt="Pixel We">
+            </div>
+            </div>
+        </section>
+        </main>
+    </div>
+        <!-- FOOTER -->
+        <footer class="site-footer">
+            BIRTHDAY.EXE — ALL SYSTEMS OPERATIONAL (I HOPE SO...)
+        </footer>
+    </div>
+    </div>
+
+    <div class="pixel-character">
+        <img id="pixel-girl" src="images/im-1.png" alt="Pixel Anna">
+        <div id="pixel-message">
+            Hi, boo! Click on me.
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+
+</body>
+
+</html>

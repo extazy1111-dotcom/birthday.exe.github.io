@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Birthday.exe</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="desktop">
+        <!-- MAIN WINDOW -->
+        <div class="window">
+            <div class="title-bar">
+                BIRTHDAY.EXE
+            </div>
+            <div class="window-content">
+                <h1>Welcome, user.</h1>
+                <p>A very important program.</p>
+                <p>Made especially for you, boo.</p>
+                <button id="openButton">OPEN PROGRAM</button>
+            </div>
+        </div>
+
+        <!-- SECRET WINDOW -->
+         <div class="modal-overlay" id="secretWindow">
+            <div class="window secret-box">
+             <div class="window-content">
+            <h2>ACCESS GRANTED</h2>
+            <p id="message">
+                Waiting for system verification...
+            </p>
+            <button id="verifyButton">
+                RUN DIAGNOSTICS
+            </button>
+            <button class="close-button" id="closeButton">X</button>
+            <h2>SECURITY CHECK</h2>
+            <p>Enter the secret password:</p>
+            <input type="text" id="passwordInput" placeholder="Enter password">
+            <button id="checkButton">CHECK ACCESS</button>
+            <p id="accessMessage">Waiting for input...</p>
+            </div>
+            </div>
+         </div>
+         <script src="script.js"></script>
+</body>
+</html>
