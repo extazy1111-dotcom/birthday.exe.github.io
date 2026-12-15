@@ -599,5 +599,5 @@ pixelGirl.addEventListener("click", function() {
     if (currentExpression >= pixelExpressions.length) {
         currentExpression = 0;
     }
-    pixelGirl.src = "images/" + pixelExpressions[currentExpression];
+    pixelGirl.src = "birthday.exe/images/" + pixelExpressions[currentExpression];
 });
