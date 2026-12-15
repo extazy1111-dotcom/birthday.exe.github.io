@@ -539,15 +539,15 @@ document.getElementById("modal-ok").addEventListener("click", closeSiteMessage);
 document.getElementById("modal-close").addEventListener("click", closeSiteMessage);
 
 const photos = [
-    "birthday.exe/images/im1.png",
-    "birthday.exe/images/im2.png",
-    "birthday.exe/images/im3.png",
-    "birthday.exe/images/im4.png",
-    "birthday.exe/images/im5.png",
-    "birthday.exe/images/im6.png",
-    "birthday.exe/images/im7.png",
-    "birthday.exe/images/im8.png",
-    "birthday.exe/images/im9.png"
+    "images/im1.png",
+    "images/im2.png",
+    "images/im3.png",
+    "images/im4.png",
+     "images/im5.png",
+    "images/im6.png",
+    "images/im7.png",
+    "images/im8.png",
+    "images/im9.png"
 ];
 
 let currentPhoto = 0;
@@ -599,5 +599,5 @@ pixelGirl.addEventListener("click", function() {
     if (currentExpression >= pixelExpressions.length) {
         currentExpression = 0;
     }
-    pixelGirl.src = "birthday.exe/images/" + pixelExpressions[currentExpression];
+    pixelGirl.src = "images/" + pixelExpressions[currentExpression];
 });
