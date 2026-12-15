@@ -600,4 +600,7 @@ pixelGirl.addEventListener("click", function() {
         currentExpression = 0;
     }
     pixelGirl.src = "images/" + pixelExpressions[currentExpression];
+
+     console.log("Текущий файл"), pixelExpressions[currentExpression];
+     console.log("Адрес"), pixelGirl.src;
 });
